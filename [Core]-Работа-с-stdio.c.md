@@ -5,8 +5,10 @@
 ***
 
 ### Простой пример с обрабткой ошибок:
+```C
 
-
+    // Указываем путь к файлу
+    
     char * pathfile = "/initrd/readme.txt";
 
     // Открываем файл (режим работы пока не важно, так как особо не проверяется)
@@ -41,7 +43,7 @@
         tty_printf("Debug stdio.c:\n\tPath: %s\n\tSize: %d\n\tText: %s\n",pathfile,fSize,buffer);
 
     }
-
+```
 
 ***
 ### uint32_t ferror(FILE* stream)
